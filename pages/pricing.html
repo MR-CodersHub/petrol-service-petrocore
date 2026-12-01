@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing &amp; Service Retainers | PetroCore Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <!-- Section 1: Page Hero -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <span>Pricing</span></div>
+        <h1 class="page-hero-title">Transparent Service Plans &amp; Retainers</h1>
+        <p class="page-hero-subtitle">Start with a complimentary baseline site assessment or scale to dedicated 24/7 enterprise corridor coverage.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Billing Cycle Toggle & 3 Pricing Plans -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
+          <div>
+            <span class="eyebrow">Commercial Tiers</span>
+            <h2 class="section-title" style="margin-bottom:0;">Choose Your Operational Coverage</h2>
+          </div>
+          <button type="button" id="billing-cycle-toggle" class="btn-outline">Switch to Annual Billing (Save 15%)</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="corp-card flex flex-col justify-between">
+            <div>
+              <span class="badge-tag mb-3">Free Trial / Audit</span>
+              <h3>Baseline Site Assessment</h3>
+              <div style="font-size:2.2rem; font-weight:800; margin:12px 0 6px;">$0 <span style="font-size:0.85rem; font-weight:500; color:var(--color-text-muted);">/ 14-day pilot</span></div>
+              <p>Complimentary initial fuel-burn telemetry audit or desktop pipeline integrity review for qualified operators.</p>
+              <ul class="who-checklist">
+                <li>✓ Remote tank-level &amp; burn-rate review</li>
+                <li>✓ HSE &amp; ISO 45001 gap checklist</li>
+                <li>✓ Fixed-price mobilization quote</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-outline w-full">Start Free Assessment</a>
+          </div>
+
+          <div class="corp-card flex flex-col justify-between" style="border: 2px solid var(--color-accent);">
+            <div>
+              <span class="badge-tag mb-3" style="background:var(--color-accent); color:#18181b;">Most Popular</span>
+              <h3>Managed Field Retainer</h3>
+              <div style="font-size:2.2rem; font-weight:800; margin:12px 0 6px;">
+                <span data-monthly="$6,900" data-annual="$5,865">$6,900</span>
+                <span style="font-size:0.85rem; font-weight:500; color:var(--color-text-muted);">/ month</span>
+              </div>
+              <p>Scheduled bulk fuel drops, IoT tank telemetry, and quarterly pipeline cathodic &amp; valve inspections.</p>
+              <ul class="who-checklist">
+                <li>✓ Automated GPS-tracked fuel replenishment</li>
+                <li>✓ 12-hour regional crew mobilization</li>
+                <li>✓ Digital custody-transfer &amp; ASTM certs</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-primary w-full">Select Managed Plan</a>
+          </div>
+
+          <div class="corp-card flex flex-col justify-between">
+            <div>
+              <span class="badge-tag mb-3">Enterprise SLA</span>
+              <h3>Corridor &amp; Basin Command</h3>
+              <div style="font-size:2.2rem; font-weight:800; margin:12px 0 6px;">
+                <span data-monthly="$18,500" data-annual="$15,725">$18,500</span>
+                <span style="font-size:0.85rem; font-weight:500; color:var(--color-text-muted);">/ month</span>
+              </div>
+              <p>Full-spectrum upstream rig support, biannual smart pigging, and 4-hour emergency pipeline response.</p>
+              <ul class="who-checklist">
+                <li>✓ Dedicated 24/7 HSE &amp; engineering crew</li>
+                <li>✓ Biannual MFL &amp; ultrasonic pigging</li>
+                <li>✓ Bonded terminal strategic fuel reserve</li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn-outline w-full">Request Enterprise SLA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Plan Comparison Highlights -->
+    <section class="section-pad section-surface">
+      <div class="container">
+        <span class="eyebrow">Included Across All Paid Plans</span>
+        <h2 class="section-title mb-8">Standard Operational Guarantees</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="corp-card"><h3>ISO 45001 Crews</h3><p style="margin-bottom:0;">100% certified personnel with BOSIET &amp; H2S clearances.</p></div>
+          <div class="corp-card"><h3>Digital Telemetry</h3><p style="margin-bottom:0;">Real-time tank inventory &amp; pressure dashboards.</p></div>
+          <div class="corp-card"><h3>ASTM Fuel Assays</h3><p style="margin-bottom:0;">Lab-verified quality certificates on every delivery.</p></div>
+          <div class="corp-card"><h3>24/7 Dispatch</h3><p style="margin-bottom:0;">Round-the-clock regional command desk access.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Billing FAQs -->
+    <section class="section-pad">
+      <div class="container max-w-3xl">
+        <span class="eyebrow">Commercial Terms</span>
+        <h2 class="section-title mb-8">Pricing &amp; Contract FAQs</h2>
+        <div class="flex flex-col gap-3">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger"><span>Can we combine fuel distribution and pipeline maintenance in one contract?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-body">Yes. Multi-service retainers receive consolidated invoicing and volume discounts across upstream, midstream, and downstream scopes.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger"><span>What is included in the 14-day Baseline Site Assessment?</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="faq-body">Our engineers review your current fuel burn logs, storage compliance, and pipeline inspection history to deliver an actionable optimization report at zero cost.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Bottom CTA -->
+    <section class="banner-section" style="padding:60px 0;">
+      <div class="banner-overlay"></div>
+      <div class="container relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="banner-eyebrow">Custom Volume Hedging</span>
+          <h2 class="banner-title" style="margin-bottom:6px;">Need a Custom Tender Proposal?</h2>
+          <p class="banner-desc" style="margin-bottom:0;">Send your RFP or annual fuel volume forecast to our commercial desk.</p>
+        </div>
+        <a href="contact.html" class="btn-primary">CONTACT COMMERCIAL DESK</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>

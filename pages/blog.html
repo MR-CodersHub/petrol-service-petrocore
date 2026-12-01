@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights &amp; Technical Blog | PetroCore Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <!-- Section 1: Page Hero -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <span>Blog</span></div>
+        <h1 class="page-hero-title">Industry Insights &amp; Engineering Briefs</h1>
+        <p class="page-hero-subtitle">Technical deep-dives on CCUS, smart pigging, IoT fuel telemetry, and zero-LTI offshore safety.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Search & Category Filter Controls -->
+    <section class="section-pad" style="padding-bottom: 32px;">
+      <div class="container">
+        <div class="corp-card flex flex-col lg:flex-row lg:items-center justify-between gap-4" style="padding:22px 24px;">
+          <div class="flex-1 max-w-md">
+            <label for="blog-search-input" class="sr-only">Search articles</label>
+            <input type="search" id="blog-search-input" class="corp-input" placeholder="Search articles by keyword, tag, or topic..." />
+          </div>
+          <div class="flex flex-wrap gap-2" id="blog-filter-bar" role="group" aria-label="Filter articles by category">
+            <button type="button" class="filter-pill is-active" data-category="All">All</button>
+            <button type="button" class="filter-pill" data-category="Sustainability">Sustainability</button>
+            <button type="button" class="filter-pill" data-category="Pipeline Tech">Pipeline Tech</button>
+            <button type="button" class="filter-pill" data-category="Fuel Logistics">Fuel Logistics</button>
+            <button type="button" class="filter-pill" data-category="HSE & Safety">HSE &amp; Safety</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Dynamic Blog Grid -->
+    <section class="section-pad" style="padding-top: 12px;">
+      <div class="container">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="blog-grid"></div>
+        <div id="blog-empty-state" class="corp-card text-center" style="display:none; padding:48px;">
+          <h3>No matching articles found</h3>
+          <p style="margin-bottom:0;">Try clearing your search term or selecting "All" categories.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Featured Whitepaper Highlight -->
+    <section class="section-pad section-surface">
+      <div class="container grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="eyebrow">2026 Technical Report</span>
+          <h2 class="section-title">Midstream Integrity &amp; Decarbonization Playbook</h2>
+          <p class="who-desc">Explore field data from 14,000 km of monitored pipelines showing how predictive ILI diagnostics cut unplanned maintenance by 42%.</p>
+          <a href="blog-details.html?id=smart-pigging-pipeline-integrity" class="btn-primary">READ FULL BRIEF</a>
+        </div>
+        <div class="corp-card">
+          <span class="badge-tag mb-3">Key Benchmark</span>
+          <h3>42% Reduction in Unplanned Downtime</h3>
+          <p style="margin-bottom:0;">Operators combining tri-axial MFL pigging with live-line composite sleeving achieved 99.94% annual corridor availability.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Editorial Inquiry CTA -->
+    <section class="banner-section" style="padding:60px 0;">
+      <div class="banner-overlay"></div>
+      <div class="container relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="banner-eyebrow">Engineering Advisory</span>
+          <h2 class="banner-title" style="margin-bottom:6px;">Have a Technical Question for Our Authors?</h2>
+          <p class="banner-desc" style="margin-bottom:0;">Connect with our process engineering and integrity leads for project-specific guidance.</p>
+        </div>
+        <a href="contact.html" class="btn-primary">CONTACT ENGINEERING</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/blog.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>

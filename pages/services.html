@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Oilfield, Fuel &amp; Pipeline Solutions | PetroCore Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <!-- Section 1: Page Hero -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <span>Services</span></div>
+        <h1 class="page-hero-title">Integrated Oil, Gas &amp; Petroleum Services</h1>
+        <p class="page-hero-subtitle">Explore our upstream oilfield support, downstream fuel distribution, and midstream pipeline integrity capabilities.</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Category Filter & Dynamic Service Cards -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
+          <div>
+            <span class="eyebrow">Service Catalog</span>
+            <h2 class="section-title" style="margin-bottom:0;">Select a Capability</h2>
+          </div>
+          <div class="flex flex-wrap gap-2" id="services-filter-bar" role="group" aria-label="Filter services by category">
+            <button type="button" class="filter-pill is-active" data-category="All">All Services</button>
+            <button type="button" class="filter-pill" data-category="Upstream Operations">Upstream Operations</button>
+            <button type="button" class="filter-pill" data-category="Downstream Logistics">Downstream Logistics</button>
+            <button type="button" class="filter-pill" data-category="Midstream Integrity">Midstream Integrity</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Operational SLA Guarantees -->
+    <section class="section-pad section-surface">
+      <div class="container">
+        <span class="eyebrow">Service Level Commitments</span>
+        <h2 class="section-title mb-8">Certified Operational Benchmarks</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="stat-card">
+            <div class="stat-number">99.8%</div>
+            <div class="stat-label">On-Time Bulk Fuel Delivery Across Regional Terminals</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">4 Hrs</div>
+            <div class="stat-label">Maximum Emergency Pipeline Dispatch Window</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">ASTM &amp; ISO Quality-Verified Fuel Batches</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Compliance & Certifications -->
+    <section class="section-pad">
+      <div class="container grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="eyebrow">Quality &amp; Safety</span>
+          <h2 class="section-title">Audited to International Petroleum Standards</h2>
+          <p class="who-desc">Every service division operates under strict third-party audited management systems covering quality, environmental protection, and occupational safety.</p>
+          <a href="about.html" class="btn-outline">VIEW SAFETY CHARTER</a>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="corp-card" style="padding:20px;"><h3>ISO 9001</h3><p style="margin-bottom:0;">Quality Management</p></div>
+          <div class="corp-card" style="padding:20px;"><h3>ISO 14001</h3><p style="margin-bottom:0;">Environmental Care</p></div>
+          <div class="corp-card" style="padding:20px;"><h3>ISO 45001</h3><p style="margin-bottom:0;">Occupational Safety</p></div>
+          <div class="corp-card" style="padding:20px;"><h3>API 653 / B31G</h3><p style="margin-bottom:0;">Tank &amp; Pipe Integrity</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Quotation CTA -->
+    <section class="banner-section" style="padding:64px 0;">
+      <div class="banner-overlay"></div>
+      <div class="container relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="banner-eyebrow">Custom Engineering Scope</span>
+          <h2 class="banner-title" style="margin-bottom:6px;">Need a Multi-Service Retainer?</h2>
+          <p class="banner-desc" style="margin-bottom:0;">Request a tailored commercial proposal combining oilfield support, fuel supply, and pipeline integrity.</p>
+        </div>
+        <a href="contact.html" class="btn-primary">REQUEST A QUOTE</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/services.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>

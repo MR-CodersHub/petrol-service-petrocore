@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | PetroCore Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main>
+    <section class="hero" style="min-height: 78vh; justify-content: center; background-image: url('../assets/pipeline-banner.svg');">
+      <div class="hero-overlay"></div>
+      <div class="container relative z-10 text-center max-w-xl mx-auto">
+        <div style="font-size: clamp(4.5rem, 10vw, 7rem); font-weight: 800; line-height: 1; color: var(--color-accent); margin-bottom: 12px;">404</div>
+        <h1 class="hero-title" style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 14px;">Pipeline Route Not Found</h1>
+        <p class="hero-subtitle mx-auto" style="margin-bottom: 28px;">
+          The page or technical brief you requested has been moved or does not exist. Use the links below to return to active operations.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="../index.html" class="btn-primary">BACK TO HOME</a>
+          <a href="services.html" class="btn-outline-light">EXPLORE SERVICES</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>

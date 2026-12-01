@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article Details — PetroCore Energy Insights</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="blog-detail-mount">
+    <!-- Section 1: Dynamic Article Hero -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span>
+          <a href="blog.html">Blog</a> <span>/</span>
+          <span id="bd-category">Article</span>
+        </div>
+        <h1 class="page-hero-title" id="bd-title">Loading Article...</h1>
+        <p class="page-hero-subtitle" id="bd-meta"></p>
+      </div>
+    </section>
+
+    <!-- Section 2 & 3: Article Body + Sidebar -->
+    <section class="section-pad">
+      <div class="container grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+        <article class="lg:col-span-2 corp-card">
+          <div id="bd-body"></div>
+
+          <!-- Section 4: Tags & Back Navigation -->
+          <div class="pt-6 mt-6 border-t border-[var(--color-border)] flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-wrap gap-2" id="bd-tags"></div>
+            <a href="blog.html" class="btn-outline">← Back to All Articles</a>
+          </div>
+        </article>
+
+        <!-- Sidebar -->
+        <aside class="flex flex-col gap-6">
+          <div class="corp-card">
+            <span class="eyebrow">More Insights</span>
+            <h3 style="margin-bottom:12px;">Related Briefs</h3>
+            <div id="bd-related-list"></div>
+          </div>
+
+          <div class="corp-card" style="background-color: var(--color-surface);">
+            <span class="eyebrow">Operational Support</span>
+            <h3>Need Field Assistance?</h3>
+            <p>Our 24/7 dispatch and engineering teams are ready to scope your upcoming turnaround or fuel contract.</p>
+            <a href="contact.html" class="btn-primary w-full">Request a Quote</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 5: Bottom CTA Banner -->
+    <section class="banner-section" style="padding:60px 0;">
+      <div class="banner-overlay"></div>
+      <div class="container relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <span class="banner-eyebrow">PetroCore Capabilities</span>
+          <h2 class="banner-title" style="margin-bottom:6px;">Explore Our Core Petroleum Services</h2>
+          <p class="banner-desc" style="margin-bottom:0;">See how we apply these engineering practices across oilfield, fuel, and pipeline operations.</p>
+        </div>
+        <a href="services.html" class="btn-primary">VIEW SERVICES</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/blog.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>

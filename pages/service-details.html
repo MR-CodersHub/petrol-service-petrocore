@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Details — PetroCore Energy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../src/styles.css" />
+</head>
+<body>
+  <div id="navbar-mount"></div>
+
+  <main id="service-detail-mount">
+    <!-- Section 1: Dynamic Hero -->
+    <section class="page-hero">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a> <span>/</span>
+          <a href="services.html">Services</a> <span>/</span>
+          <span id="sd-hero-category">Service</span>
+        </div>
+        <h1 class="page-hero-title" id="sd-hero-title">Loading Service...</h1>
+        <p class="page-hero-subtitle" id="sd-hero-subtitle"></p>
+      </div>
+    </section>
+
+    <!-- Section 2: Overview & Key Features -->
+    <section class="section-pad">
+      <div class="container grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="badge-tag" id="sd-sla">SLA Verified</span>
+          </div>
+          <h2 class="section-title">Operational Scope &amp; Deliverables</h2>
+          <p id="sd-description" style="color:var(--color-text-muted); font-size:0.96rem; line-height:1.7; margin-bottom:28px;"></p>
+
+          <h3 style="font-size:1.1rem; font-weight:700; margin-bottom:16px;">Included Technical Capabilities</h3>
+          <ul id="sd-features-list" class="flex flex-col gap-3"></ul>
+        </div>
+
+        <aside class="corp-card">
+          <span class="eyebrow">Direct Dispatch</span>
+          <h3>Request This Service</h3>
+          <p>Speak with a lead project engineer to scope site requirements, timelines, and HSE documentation.</p>
+          <a href="contact.html" class="btn-primary w-full mb-3">Request Quotation</a>
+          <a href="tel:+17135550192" class="btn-outline w-full">Call +1 (713) 555-0192</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 3: Service Pricing Tiers -->
+    <section class="section-pad section-surface">
+      <div class="container">
+        <span class="eyebrow">Commercial Models</span>
+        <h2 class="section-title mb-8">Flexible Engagement Tiers</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="sd-pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Service-Specific FAQs -->
+    <section class="section-pad">
+      <div class="container max-w-3xl">
+        <span class="eyebrow">Technical Questions</span>
+        <h2 class="section-title mb-8">Frequently Asked Questions</h2>
+        <div class="flex flex-col gap-3" id="sd-faq-list"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Explore Other Services -->
+    <section class="section-pad section-surface">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="eyebrow">Related Capabilities</span>
+            <h2 class="section-title" style="margin-bottom:0;">Explore Other Services</h2>
+          </div>
+          <a href="services.html" class="btn-outline">ALL SERVICES</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="sd-other-services"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+
+  <script src="../src/data.js"></script>
+  <script src="../src/navbar.js"></script>
+  <script src="../src/footer.js"></script>
+  <script src="../src/services.js"></script>
+  <script src="../src/form-validation.js"></script>
+  <script src="../src/main.js"></script>
+</body>
+</html>
