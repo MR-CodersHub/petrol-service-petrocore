@@ -88,7 +88,7 @@
                 <a href="${base}index.html" class="nav-link ${isActive('home') ? 'active' : ''}">HOME</a>
               </li>
               <li class="nav-item">
-                <a href="${base}pages/home-2.html" class="nav-link ${isActive('home-2') ? 'active' : ''}">NICHE OPS</a>
+                <a href="${base}pages/home-2.html" class="nav-link ${isActive('home-2') ? 'active' : ''}">HOME 2</a>
               </li>
               <li class="nav-item">
                 <a href="${base}pages/about.html" class="nav-link ${isActive('about') ? 'active' : ''}">

@@ -35,7 +35,7 @@
           <h4 class="footer-heading">Company</h4>
           <ul class="footer-links">
             <li><a href="${base}index.html">Home</a></li>
-            <li><a href="${base}pages/home-2.html">Niche Operations</a></li>
+            <li><a href="${base}pages/home-2.html">Home 2</a></li>
             <li><a href="${base}pages/about.html">About Us</a></li>
             <li><a href="${base}pages/blog.html">Insights &amp; Blog</a></li>
             <li><a href="${base}pages/contact.html">Contact &amp; Quotes</a></li>
